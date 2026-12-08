@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Acesso Restrito | Portal Escolar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon"><a href="index.html"><img src="PRATA-PNG.png" width="45" height="40"></a></div>
+                <div>
+                    <h1>PORTAL D. PRATA</h1>
+                    <p>Área administrativa</p>
+                </div>
+            </div>
+
+            <nav class="menu">
+                <a href="index.html">Voltar ao portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="login-container">
+
+        <div class="login-card">
+
+            <div class="login-icon">E</div>
+
+            <h2>Acesso restrito</h2>
+
+            <p>Entre com suas credenciais administrativas.</p>
+
+            <form id="login-form">
+
+                <label for="usuario">Usuário</label>
+                <input
+                    type="text"
+                    id="usuario"
+                    placeholder="Digite seu usuário"
+                    required
+                >
+
+                <label for="senha">Senha</label>
+                <input
+                    type="password"
+                    id="senha"
+                    placeholder="Digite sua senha"
+                    required
+                >
+
+                <p id="erro-login" class="erro-login" hidden>
+                    Usuário ou senha incorretos.
+                </p>
+
+                <button type="submit" class="btn-primary">
+                    Entrar
+                </button>
+
+            </form>
+
+            <a href="index.html" class="voltar-link">
+                Voltar para a página inicial
+            </a>
+            
+
+        </div>
+
+    </main>
+
+    <script src="auth.js"></script>
+
+    <script>
+        document
+            .getElementById("login-form")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                const usuario = document.getElementById("usuario").value;
+                const senha = document.getElementById("senha").value;
+
+                const sucesso = realizarLogin(usuario, senha);
+
+                if (!sucesso) {
+                    document.getElementById("erro-login").hidden = false;
+                }
+
+            });
+    </script>
+
+</body>
+</html>

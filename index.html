@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portal Escolar | Avisos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+
+            <div class="logo">
+                <div class="logo-icon"><a href="index.html"><img src="PRATA-PNG.png" width="45" height="40"></a></div>
+
+                <div>
+                    <h1>PORTAL D. PRATA</h1>
+                    <p>Central de avisos e comunicados da ECIT Prata</p>
+                </div>
+            </div>
+        
+
+            <nav class="menu">
+                <a href="index.html" class="active">Início</a>
+                <a href="#avisos">Avisos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="login.html" class="admin-link">
+                    Área restrita
+                </a>
+            </nav>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-label">COMUNICAÇÃO INSTITUCIONAL</span>
+
+                <h2>Informação ao alcance de todos.</h2>
+
+                <p>
+                    Acompanhe os comunicados, notícias, eventos
+                    e informações importantes do Gigantão!
+                </p>
+
+                <a href="#avisos" class="hero-button">
+                    Consultar avisos
+                </a>
+            </div>
+        </section>
+
+        <section class="container" id="avisos">
+
+           
+
+            <div class="search-area">
+
+                <input
+                    type="text"
+                    id="pesquisa"
+                    placeholder="Pesquisar avisos..."
+                >
+
+                <select id="filtro">
+                    <option value="todos">Todas as categorias</option>
+                    <option value="urgente">Urgente</option>
+                    <option value="comunicado">Comunicados</option>
+                    <option value="evento">Eventos</option>
+                    <option value="academico">Acadêmico</option>
+                    <option value="informativo">Informativos</option>
+                </select>
+
+            </div>
+            
+            <div class="section-header">
+                <div>
+                    <h2>Quadro de avisos</h2>
+                    <p>Confira as últimas publicações da escola.</p>
+                </div>
+            </div>
+
+            <div id="lista-avisos" class="avisos-grid">
+                <!-- Avisos inseridos pelo JS -->
+            </div>
+
+            <p id="mensagem-vazia" class="mensagem-vazia" hidden>
+                Nenhum aviso encontrado.
+            </p>
+
+        </section>
+
+        <section class="about" id="sobre">
+            <div class="container">
+                <span class="section-label">NOSSA COMUNICAÇÃO</span>
+
+                <h2>Uma escola mais conectada.</h2>
+
+                <p>
+                    Este portal foi desenvolvido para facilitar
+                    o acesso às informações escolares, aproximando
+                    a instituição de toda a comunidade, incluindo professores e alunos.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Icaro Pereira & Kauã Cabral © 2026</p>
+        <p>Todos os direitos reservados à Icaro & Kauã.</p>
+    </footer>
+
+    <script src="aviso.js"></script>
+
+</body>
+</html>

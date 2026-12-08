@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Publicar Aviso | Portal Escolar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+
+            <div class="logo">
+                <div class="logo-icon"><a href="index.html"><img src="PRATA-PNG.png" width="45" height="40"></a></div>
+                <div>
+                    <h1>PORTAL D. PRATA</h1>
+                    <p>Gerenciamento de publicações</p>
+                </div>
+            </div>
+
+            <nav class="menu">
+                <a href="painel.html">Painel</a>
+                <a href="index.html">Portal</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="form-container">
+
+        <div class="form-heading">
+            <span class="section-label">PUBLICAÇÕES</span>
+            <h2 id="titulo-pagina">Novo aviso</h2>
+            <p>Preencha as informações para publicar um comunicado.</p>
+        </div>
+
+        <form id="form-aviso" class="publication-form">
+
+            <label for="titulo">Título do aviso</label>
+            <input
+                type="text"
+                id="titulo"
+                placeholder="Ex: Comunicado importante"
+                maxlength="120"
+                required
+            >
+
+            <label for="descricao">Descrição</label>
+            <textarea
+                id="descricao"
+                rows="7"
+                maxlength="3000"
+                placeholder="Escreva o conteúdo do aviso..."
+                required
+            ></textarea>
+
+            <!-- IMAGEM DO AVISO -->
+
+            <label for="imagem">Imagem do aviso (opcional)</label>
+
+            <div class="imagem-upload">
+
+                <input
+                    type="file"
+                    id="imagem"
+                    accept="image/jpeg, image/png, image/webp"
+                >
+
+                <label for="imagem" class="imagem-upload-label">
+                    <span class="imagem-upload-icone">+</span>
+                    <strong>Selecionar imagem</strong>
+                    <small>JPG, PNG ou WEBP</small>
+                </label>
+
+                <div id="area-preview" class="area-preview" hidden>
+
+                    <img
+                        id="preview-imagem"
+                        src=""
+                        alt="Pré-visualização da imagem do aviso"
+                    >
+
+                    <button
+                        type="button"
+                        id="remover-imagem"
+                        class="btn-remover-imagem"
+                    >
+                        Remover imagem
+                    </button>
+
+                </div>
+
+            </div>
+
+            <label for="categoria">Categoria</label>
+
+            <select id="categoria" required>
+                <option value="">Selecione uma categoria</option>
+                <option value="urgente">Urgente</option>
+                <option value="comunicado">Comunicado</option>
+                <option value="evento">Evento</option>
+                <option value="academico">Acadêmico</option>
+                <option value="informativo">Informativo</option>
+            </select>
+
+            <label for="data">Data da publicação</label>
+            <input type="date" id="data" required>
+
+            <label for="autor">Setor responsável</label>
+            <input
+                type="text"
+                id="autor"
+                placeholder="Ex: Direção Escolar"
+                maxlength="80"
+                required
+            >
+
+            <div class="form-buttons">
+
+                <a href="painel.html" class="btn-secondary">
+                    Cancelar
+                </a>
+
+                <button type="submit" class="btn-primary">
+                    Salvar publicação
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <p>Icaro Pereira & Kauã Cabral © 2026</p>
+        <p>Todos os direitos reservados à Icaro & Kauã.</p>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="aviso.js"></script>
+    <script src="publicar.js"></script>
+
+</body>
+</html>
